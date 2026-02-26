@@ -13,11 +13,13 @@ const Login = () => {
 
     // store setup not done yet...
     // const dispatch = useDispatch()
+
     // const navigate = useNavigate()
 
+    console.log('login screen')
   return (
     <View>
-      <Text> screen</Text>
+      <Text> login screen</Text>
     </View>
   )
 }
